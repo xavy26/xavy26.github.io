@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Luis Paredes Cuenca · Software engineer</title>
+<meta name="description" content="Portfolio of Luis Paredes Cuenca, software engineer in Loja, Ecuador: experience, projects and technology. NestJS and NATS backends, Flutter apps and agentic AI systems.">
+<link rel="canonical" href="https://xavy26.github.io/en/">
+<link rel="alternate" hreflang="es" href="https://xavy26.github.io/">
+<link rel="alternate" hreflang="en" href="https://xavy26.github.io/en/">
+<meta property="og:title" content="Luis Paredes Cuenca · Software engineer">
+<meta property="og:description" content="Portfolio of Luis Paredes Cuenca, software engineer in Loja, Ecuador: experience, projects and technology. NestJS and NATS backends, Flutter apps and agentic AI systems.">
+<meta property="og:type" content="profile">
+<meta property="og:url" content="https://xavy26.github.io/en/">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Luis Paredes Cuenca", "jobTitle": "Software engineer", "worksFor": {"@type": "Organization", "name": "DIGO SAS"}, "address": {"@type": "PostalAddress", "addressLocality": "Loja", "addressCountry": "EC"}, "url": "https://xavy26.github.io/", "sameAs": ["https://github.com/xavy26", "https://www.linkedin.com/in/luis-paredes-cuenca/"]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <nav aria-label="Main navigation">
+    <a href="#experience">Experience</a>
+    <a href="#projects">Projects</a>
+    <a href="#stack">Technology</a>
+    <a href="#focus">Current focus</a>
+    <a href="#contact">Contact</a>
+    <a class="lang" href="../" hreflang="es" lang="es" aria-label="Leer esta página en español">Español</a>
+  </nav>
+</header>
+<main id="main">
+<section class="hero">
+  <p class="where">Loja, Ecuador</p>
+  <h1>Luis Paredes Cuenca</h1>
+  <p class="headline">Software engineer · Backend and architecture · Expanding into AI and agentic systems</p>
+  <p class="actions">
+    <a class="button" href="https://github.com/xavy26" rel="me noopener">GitHub</a>
+    <a class="button" href="https://www.linkedin.com/in/luis-paredes-cuenca/" rel="me noopener">LinkedIn</a>
+    <a class="button ghost" href="javascript:window.print()" role="button">Print / PDF</a>
+  </p>
+</section>
+<section id="about"><h2>About</h2><p>I design and build backend systems for production products: NestJS microservices that talk over NATS, APIs backed by PostgreSQL and MongoDB, Redis for caching and coordination, and the mobile and web clients that sit on top of them.</p><p>I also ship the Flutter apps that consume those services, so I work on both sides of an API contract. I am now building a second specialization in AI engineering, focused on agentic systems that plug into existing enterprise software.</p></section>
+<section id="experience"><h2>Experience</h2>
+<article class="job">
+  <header>
+    <h3>Software engineer · <a href="https://github.com/DIGOAI" rel="noopener">DIGO SAS</a></h3>
+    <p class="meta"><time datetime="2023-08">Aug 2023</time> – present</p>
+  </header>
+  <p>Main product: Piatti, a multi-tenant point-of-sale and operations platform for restaurants. I am a core contributor to the backend and the Flutter apps.</p>
+  <ul class="bullets"><li>Backend services in NestJS and Node.js: a gateway as the HTTP entry point and domain services behind it over NATS, with user context propagated through headers and consistent error mapping.</li><li>Data modeling with MongoDB and PostgreSQL per service, and Redis for caching and coordination.</li><li>Real-time events to the point-of-sale and kitchen apps with Socket.IO and Firebase Cloud Messaging.</li><li>Flutter applications (point of sale and kitchen display) with Riverpod and BLoC.</li><li>Deployment on DigitalOcean with Docker, and integration with payment, electronic-invoicing and messaging providers.</li></ul>
+  <ul class="tags" aria-label="Technology"><li>NestJS</li><li>TypeScript</li><li>NATS</li><li>PostgreSQL</li><li>MongoDB</li><li>Redis</li><li>Docker</li><li>DigitalOcean</li><li>Flutter</li><li>Riverpod</li><li>BLoC</li></ul>
+</article>
+</section>
+<section id="projects"><h2>Projects</h2>
+<h3>Product work</h3>
+<div class="grid">
+<article class="card">
+  <h4>Piatti <span class="period">2023 –</span></h4>
+  <p class="status">Company product (private code)</p>
+  <p>Multi-tenant restaurant platform. The code is proprietary, so I only publish an architecture case study: gateway, services over NATS, mixed data stores, real time and Flutter apps.</p>
+  <ul class="tags" aria-label="Technology"><li>NestJS</li><li>NATS</li><li>MongoDB</li><li>PostgreSQL</li><li>Flutter</li></ul>
+  <p class="link"><a href="https://github.com/xavy26/piatti-case-study" rel="noopener">View on GitHub <span aria-hidden="true">→</span></a></p>
+</article>
+<article class="card">
+  <h4>piatti-common-lib <span class="period">2026</span></h4>
+  <p class="status">Open source, maintained by the DIGO team</p>
+  <p>Shared NestJS library for the Piatti microservices: a NATS and Redis transport module, Prometheus metrics for HTTP and message handlers, and logging with request-ID propagation. I contribute to it.</p>
+  <ul class="tags" aria-label="Technology"><li>NestJS</li><li>NATS</li><li>Redis</li><li>Prometheus</li></ul>
+  <p class="link"><a href="https://github.com/DIGOAI/piatti-common-lib" rel="noopener">View on GitHub <span aria-hidden="true">→</span></a></p>
+</article>
+</div>
+<h3>Own projects and open source</h3>
+<div class="grid">
+<article class="card">
+  <h4>stock-reconciliation-agent <span class="period">2026</span></h4>
+  <p class="status">Work in progress: milestone 4 of 5</p>
+  <p>An agent that investigates why inventory and sales orders disagree, explains the cause and proposes a fix that a person approves. Arithmetic is deterministic code; the model only investigates and explains. Includes an MCP server, a LangGraph graph with human approval and an evaluation harness. There are no results with a real model yet.</p>
+  <ul class="tags" aria-label="Technology"><li>Python</li><li>LangGraph</li><li>MCP</li><li>SQLAlchemy</li><li>PostgreSQL</li><li>pytest</li></ul>
+  <p class="link"><a href="https://github.com/xavy26/stock-reconciliation-agent" rel="noopener">View on GitHub <span aria-hidden="true">→</span></a></p>
+</article>
+<article class="card">
+  <h4>nest-template</h4>
+  <p class="status">Starter template</p>
+  <p>NestJS REST API starter: JWT authentication, role-based guards, TypeORM on PostgreSQL, Joi-validated configuration and Swagger. Its README lists what still needs hardening before production.</p>
+  <ul class="tags" aria-label="Technology"><li>NestJS</li><li>TypeORM</li><li>PostgreSQL</li><li>JWT</li><li>Swagger</li></ul>
+  <p class="link"><a href="https://github.com/xavy26/nest-template" rel="noopener">View on GitHub <span aria-hidden="true">→</span></a></p>
+</article>
+<article class="card">
+  <h4>flutter-riverpod-template</h4>
+  <p class="status">Starter template</p>
+  <p>Feature-first Flutter skeleton with clean architecture: Riverpod, GoRouter and domain, infrastructure and presentation layers per feature.</p>
+  <ul class="tags" aria-label="Technology"><li>Flutter</li><li>Dart</li><li>Riverpod</li><li>GoRouter</li></ul>
+  <p class="link"><a href="https://github.com/xavy26/flutter-riverpod-template" rel="noopener">View on GitHub <span aria-hidden="true">→</span></a></p>
+</article>
+</div>
+<h3>Other projects</h3>
+<div class="grid">
+<article class="card">
+  <h4>planpromin_landing <span class="period">2024</span></h4>
+  <p class="status">Live</p>
+  <p>Landing page for PLANPROMIN S.A. built with Astro and deployed on Vercel.</p>
+  <ul class="tags" aria-label="Technology"><li>Astro</li><li>TypeScript</li><li>Vercel</li></ul>
+  <p class="link"><a href="https://planpromin-landing.vercel.app" rel="noopener">Visit site <span aria-hidden="true">→</span></a></p>
+</article>
+<article class="card">
+  <h4>management-tasks <span class="period">2023</span></h4>
+  <p class="status">Practice project</p>
+  <p>Task-management REST API in TypeScript with PostgreSQL, documented in Postman, with a deployment guide for Ubuntu on AWS.</p>
+  <ul class="tags" aria-label="Technology"><li>TypeScript</li><li>PostgreSQL</li><li>AWS</li></ul>
+  <p class="link"><a href="https://github.com/xavy26/management-tasks" rel="noopener">View on GitHub <span aria-hidden="true">→</span></a></p>
+</article>
+</div>
+<p class="more">All my public code is on <a href="https://github.com/xavy26" rel="me noopener">github.com/xavy26</a>.</p>
+</section>
+<section id="stack"><h2>Technology</h2>
+<dl class="stack"><div><dt>Languages</dt><dd><ul class="tags"><li>TypeScript</li><li>JavaScript</li><li>Dart</li><li>Python</li><li>SQL</li></ul></dd></div><div><dt>Backend</dt><dd><ul class="tags"><li>Node.js</li><li>NestJS</li><li>Express.js</li><li>TypeORM</li><li>Mongoose</li><li>Socket.IO</li></ul></dd></div><div><dt>Messaging and caching</dt><dd><ul class="tags"><li>NATS</li><li>Redis</li><li>Valkey</li></ul></dd></div><div><dt>Databases</dt><dd><ul class="tags"><li>PostgreSQL</li><li>MongoDB</li></ul></dd></div><div><dt>Cloud and DevOps</dt><dd><ul class="tags"><li>Docker</li><li>Docker Compose</li><li>DigitalOcean</li><li>Dokploy</li><li>GitHub Actions</li></ul></dd></div><div><dt>Mobile</dt><dd><ul class="tags"><li>Flutter</li><li>Riverpod</li><li>BLoC</li><li>GoRouter</li><li>Dio</li><li>Firebase Cloud Messaging</li></ul></dd></div><div><dt>Observability</dt><dd><ul class="tags"><li>Prometheus metrics</li><li>Structured logging</li></ul></dd></div></dl>
+</section>
+<section id="focus"><h2>Current focus</h2>
+<p>I am building a second specialization in AI engineering while continuing to work as a backend engineer. This is where it really stands:</p>
+<table class="focus"><tbody><tr><th scope="row">Python, FastAPI</th><td>Intermediate</td></tr><tr><th scope="row">LangGraph, MCP</th><td>Learning; used in a project in progress (above), no results with a real model yet</td></tr><tr><th scope="row">LangChain, RAG</th><td>Learning; no production system to show</td></tr><tr><th scope="row">Connecting agents to enterprise systems</th><td>Goal: where my messaging, API and multi-tenant data experience adds the most</td></tr></tbody></table>
+</section>
+<section id="contact"><h2>Contact</h2>
+<ul class="contact">
+  <li>LinkedIn: <a href="https://www.linkedin.com/in/luis-paredes-cuenca/" rel="me noopener">luis-paredes-cuenca</a></li>
+  <li>GitHub: <a href="https://github.com/xavy26" rel="me noopener">@xavy26</a></li>
+</ul>
+</section>
+</main>
+<footer>
+  <p>Most of my professional work lives in private company repositories, so this page shows only what is public, or a high-level description.</p>
+  <p>Updated: Dec 2026</p>
+</footer>
+</body>
+</html>

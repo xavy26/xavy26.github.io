@@ -1,0 +1,346 @@
+{
+  "name": "Luis Paredes Cuenca",
+  "location": "Loja, Ecuador",
+  "site": "https://xavy26.github.io/",
+  "updated": "2026-12",
+  "links": {
+    "github": "https://github.com/xavy26",
+    "linkedin": "https://www.linkedin.com/in/luis-paredes-cuenca/"
+  },
+  "headline": {
+    "es": "Ingeniero de software · Backend y arquitectura · Ampliando hacia IA y sistemas agénticos",
+    "en": "Software engineer · Backend and architecture · Expanding into AI and agentic systems"
+  },
+  "about": {
+    "es": [
+      "Diseño y construyo sistemas backend para productos en producción: microservicios en NestJS que se comunican por NATS, APIs sobre PostgreSQL y MongoDB, Redis para caché y coordinación, y las aplicaciones móviles y web que se apoyan en ellos.",
+      "También desarrollo las apps Flutter que consumen esos servicios, así que trabajo a ambos lados de un contrato de API. Ahora construyo una segunda especialidad en ingeniería de IA, enfocada en sistemas agénticos que se integran con software empresarial."
+    ],
+    "en": [
+      "I design and build backend systems for production products: NestJS microservices that talk over NATS, APIs backed by PostgreSQL and MongoDB, Redis for caching and coordination, and the mobile and web clients that sit on top of them.",
+      "I also ship the Flutter apps that consume those services, so I work on both sides of an API contract. I am now building a second specialization in AI engineering, focused on agentic systems that plug into existing enterprise software."
+    ]
+  },
+  "experience": [
+    {
+      "company": "DIGO SAS",
+      "url": "https://github.com/DIGOAI",
+      "role": {
+        "es": "Ingeniero de software",
+        "en": "Software engineer"
+      },
+      "start": "2023-08",
+      "end": null,
+      "summary": {
+        "es": "Producto principal: Piatti, una plataforma multi-tenant de punto de venta y operación para restaurantes. Soy colaborador principal del backend y de las apps Flutter.",
+        "en": "Main product: Piatti, a multi-tenant point-of-sale and operations platform for restaurants. I am a core contributor to the backend and the Flutter apps."
+      },
+      "highlights": {
+        "es": [
+          "Servicios backend en NestJS y Node.js: un gateway como entrada HTTP y servicios de dominio detrás, comunicados por NATS, con contexto de usuario propagado por cabeceras y mapeo coherente de errores.",
+          "Modelado de datos con MongoDB y PostgreSQL según el servicio, y Redis para caché y coordinación.",
+          "Eventos en tiempo real hacia las apps de punto de venta y de cocina con Socket.IO y Firebase Cloud Messaging.",
+          "Aplicaciones Flutter (punto de venta y pantalla de cocina) con Riverpod y BLoC.",
+          "Despliegue en DigitalOcean con Docker, e integración con proveedores de pagos, facturación electrónica y mensajería."
+        ],
+        "en": [
+          "Backend services in NestJS and Node.js: a gateway as the HTTP entry point and domain services behind it over NATS, with user context propagated through headers and consistent error mapping.",
+          "Data modeling with MongoDB and PostgreSQL per service, and Redis for caching and coordination.",
+          "Real-time events to the point-of-sale and kitchen apps with Socket.IO and Firebase Cloud Messaging.",
+          "Flutter applications (point of sale and kitchen display) with Riverpod and BLoC.",
+          "Deployment on DigitalOcean with Docker, and integration with payment, electronic-invoicing and messaging providers."
+        ]
+      },
+      "stack": [
+        "NestJS",
+        "TypeScript",
+        "NATS",
+        "PostgreSQL",
+        "MongoDB",
+        "Redis",
+        "Docker",
+        "DigitalOcean",
+        "Flutter",
+        "Riverpod",
+        "BLoC"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "piatti",
+      "group": "work",
+      "name": "Piatti",
+      "url": "https://github.com/xavy26/piatti-case-study",
+      "period": "2023 –",
+      "status": {
+        "es": "Producto de empresa (código privado)",
+        "en": "Company product (private code)"
+      },
+      "description": {
+        "es": "Plataforma multi-tenant para restaurantes. El código es propietario, por eso solo publico un caso de estudio de arquitectura: gateway, servicios sobre NATS, datos mixtos, tiempo real y apps Flutter.",
+        "en": "Multi-tenant restaurant platform. The code is proprietary, so I only publish an architecture case study: gateway, services over NATS, mixed data stores, real time and Flutter apps."
+      },
+      "stack": [
+        "NestJS",
+        "NATS",
+        "MongoDB",
+        "PostgreSQL",
+        "Flutter"
+      ]
+    },
+    {
+      "id": "piatti-common-lib",
+      "group": "work",
+      "name": "piatti-common-lib",
+      "url": "https://github.com/DIGOAI/piatti-common-lib",
+      "period": "2026",
+      "status": {
+        "es": "Código abierto, mantenido por el equipo de DIGO",
+        "en": "Open source, maintained by the DIGO team"
+      },
+      "description": {
+        "es": "Librería compartida de NestJS para los microservicios de Piatti: módulo de transporte NATS y Redis, métricas Prometheus para HTTP y manejadores de mensajes, y logging con propagación de request-ID. Contribuyo a ella.",
+        "en": "Shared NestJS library for the Piatti microservices: a NATS and Redis transport module, Prometheus metrics for HTTP and message handlers, and logging with request-ID propagation. I contribute to it."
+      },
+      "stack": [
+        "NestJS",
+        "NATS",
+        "Redis",
+        "Prometheus"
+      ]
+    },
+    {
+      "id": "stock-reconciliation-agent",
+      "group": "open",
+      "name": "stock-reconciliation-agent",
+      "url": "https://github.com/xavy26/stock-reconciliation-agent",
+      "period": "2026",
+      "status": {
+        "es": "En desarrollo: hito 4 de 5",
+        "en": "Work in progress: milestone 4 of 5"
+      },
+      "description": {
+        "es": "Un agente que investiga por qué el inventario y las órdenes de venta no coinciden, explica la causa y propone una corrección que una persona aprueba. La aritmética es código determinista; el modelo solo investiga y explica. Incluye servidor MCP, grafo de LangGraph con aprobación humana y un arnés de evaluación. Todavía no hay resultados con un modelo real.",
+        "en": "An agent that investigates why inventory and sales orders disagree, explains the cause and proposes a fix that a person approves. Arithmetic is deterministic code; the model only investigates and explains. Includes an MCP server, a LangGraph graph with human approval and an evaluation harness. There are no results with a real model yet."
+      },
+      "stack": [
+        "Python",
+        "LangGraph",
+        "MCP",
+        "SQLAlchemy",
+        "PostgreSQL",
+        "pytest"
+      ]
+    },
+    {
+      "id": "nest-template",
+      "group": "open",
+      "name": "nest-template",
+      "url": "https://github.com/xavy26/nest-template",
+      "period": "",
+      "status": {
+        "es": "Plantilla",
+        "en": "Starter template"
+      },
+      "description": {
+        "es": "Base para APIs REST con NestJS: autenticación JWT, guards por rol, TypeORM sobre PostgreSQL, configuración validada con Joi y Swagger. El README indica qué falta endurecer antes de producción.",
+        "en": "NestJS REST API starter: JWT authentication, role-based guards, TypeORM on PostgreSQL, Joi-validated configuration and Swagger. Its README lists what still needs hardening before production."
+      },
+      "stack": [
+        "NestJS",
+        "TypeORM",
+        "PostgreSQL",
+        "JWT",
+        "Swagger"
+      ]
+    },
+    {
+      "id": "flutter-riverpod-template",
+      "group": "open",
+      "name": "flutter-riverpod-template",
+      "url": "https://github.com/xavy26/flutter-riverpod-template",
+      "period": "",
+      "status": {
+        "es": "Plantilla",
+        "en": "Starter template"
+      },
+      "description": {
+        "es": "Esqueleto de Flutter por funcionalidades con arquitectura limpia: Riverpod, GoRouter y capas de dominio, infraestructura y presentación por feature.",
+        "en": "Feature-first Flutter skeleton with clean architecture: Riverpod, GoRouter and domain, infrastructure and presentation layers per feature."
+      },
+      "stack": [
+        "Flutter",
+        "Dart",
+        "Riverpod",
+        "GoRouter"
+      ]
+    },
+    {
+      "id": "planpromin",
+      "group": "other",
+      "name": "planpromin_landing",
+      "url": "https://planpromin-landing.vercel.app",
+      "period": "2024",
+      "status": {
+        "es": "Publicado",
+        "en": "Live"
+      },
+      "description": {
+        "es": "Página de presentación para PLANPROMIN S.A. construida con Astro y desplegada en Vercel.",
+        "en": "Landing page for PLANPROMIN S.A. built with Astro and deployed on Vercel."
+      },
+      "stack": [
+        "Astro",
+        "TypeScript",
+        "Vercel"
+      ]
+    },
+    {
+      "id": "management-tasks",
+      "group": "other",
+      "name": "management-tasks",
+      "url": "https://github.com/xavy26/management-tasks",
+      "period": "2023",
+      "status": {
+        "es": "Proyecto de práctica",
+        "en": "Practice project"
+      },
+      "description": {
+        "es": "API REST para gestión de tareas en TypeScript con PostgreSQL, documentada en Postman, con una guía de despliegue en Ubuntu sobre AWS.",
+        "en": "Task-management REST API in TypeScript with PostgreSQL, documented in Postman, with a deployment guide for Ubuntu on AWS."
+      },
+      "stack": [
+        "TypeScript",
+        "PostgreSQL",
+        "AWS"
+      ]
+    }
+  ],
+  "stack": [
+    {
+      "category": {
+        "es": "Lenguajes",
+        "en": "Languages"
+      },
+      "items": [
+        "TypeScript",
+        "JavaScript",
+        "Dart",
+        "Python",
+        "SQL"
+      ]
+    },
+    {
+      "category": {
+        "es": "Backend",
+        "en": "Backend"
+      },
+      "items": [
+        "Node.js",
+        "NestJS",
+        "Express.js",
+        "TypeORM",
+        "Mongoose",
+        "Socket.IO"
+      ]
+    },
+    {
+      "category": {
+        "es": "Mensajería y caché",
+        "en": "Messaging and caching"
+      },
+      "items": [
+        "NATS",
+        "Redis",
+        "Valkey"
+      ]
+    },
+    {
+      "category": {
+        "es": "Bases de datos",
+        "en": "Databases"
+      },
+      "items": [
+        "PostgreSQL",
+        "MongoDB"
+      ]
+    },
+    {
+      "category": {
+        "es": "Nube y DevOps",
+        "en": "Cloud and DevOps"
+      },
+      "items": [
+        "Docker",
+        "Docker Compose",
+        "DigitalOcean",
+        "Dokploy",
+        "GitHub Actions"
+      ]
+    },
+    {
+      "category": {
+        "es": "Móvil",
+        "en": "Mobile"
+      },
+      "items": [
+        "Flutter",
+        "Riverpod",
+        "BLoC",
+        "GoRouter",
+        "Dio",
+        "Firebase Cloud Messaging"
+      ]
+    },
+    {
+      "category": {
+        "es": "Observabilidad",
+        "en": "Observability"
+      },
+      "items": [
+        {
+          "es": "Métricas Prometheus",
+          "en": "Prometheus metrics"
+        },
+        {
+          "es": "Logging estructurado",
+          "en": "Structured logging"
+        }
+      ]
+    }
+  ],
+  "focus": [
+    {
+      "topic": "Python, FastAPI",
+      "status": {
+        "es": "Intermedio",
+        "en": "Intermediate"
+      }
+    },
+    {
+      "topic": "LangGraph, MCP",
+      "status": {
+        "es": "Aprendiendo; usados en un proyecto en desarrollo (arriba), aún sin resultados con un modelo real",
+        "en": "Learning; used in a project in progress (above), no results with a real model yet"
+      }
+    },
+    {
+      "topic": "LangChain, RAG",
+      "status": {
+        "es": "Aprendiendo; sin sistema en producción que mostrar",
+        "en": "Learning; no production system to show"
+      }
+    },
+    {
+      "topic": {
+        "es": "Conectar agentes con sistemas empresariales",
+        "en": "Connecting agents to enterprise systems"
+      },
+      "status": {
+        "es": "Objetivo: es donde mi experiencia en mensajería, APIs y datos multi-tenant aporta más",
+        "en": "Goal: where my messaging, API and multi-tenant data experience adds the most"
+      }
+    }
+  ]
+}
