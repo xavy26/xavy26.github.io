@@ -96,6 +96,8 @@ def e(value: object, lang: str) -> str:
 
 
 def month(value: str, lang: str) -> str:
+    if "-" not in value:  # year only
+        return value
     year, mm = value.split("-")
     return f"{UI[lang]['months'][int(mm) - 1]} {year}"
 

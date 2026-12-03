@@ -96,6 +96,34 @@
       ]
     },
     {
+      "company": "BINNARIUM S.A.",
+      "url": null,
+      "role": {
+        "es": "Desarrollador de back-end",
+        "en": "Back-end developer"
+      },
+      "start": "2022-04",
+      "end": "2022-07",
+      "summary": {
+        "es": "Contrato temporal en remoto: sistema de gestión para parques recreativos y tienda virtual.",
+        "en": "Temporary remote contract: management system for recreational parks, and an online store."
+      },
+      "highlights": {
+        "es": [
+          "Desarrollo del sistema de gestión para parques recreativos y de la tienda virtual."
+        ],
+        "en": [
+          "Built the management system for recreational parks and the online store."
+        ]
+      },
+      "stack": [
+        "Node.js",
+        "TypeScript",
+        "Google Cloud Platform",
+        "Flutter"
+      ]
+    },
+    {
       "company": "Tecnologia-Higo S.A.",
       "url": null,
       "role": {
@@ -128,34 +156,6 @@
         "Java",
         "Flutter",
         "Linux"
-      ]
-    },
-    {
-      "company": "BINNARIUM S.A.",
-      "url": null,
-      "role": {
-        "es": "Desarrollador",
-        "en": "Developer"
-      },
-      "start": "2020-05",
-      "end": "2022-02",
-      "summary": {
-        "es": "Sistema de gestión para parques recreativos y tienda virtual.",
-        "en": "Management system for recreational parks, and an online store."
-      },
-      "highlights": {
-        "es": [
-          "Desarrollo del sistema de gestión para parques recreativos y de la tienda virtual."
-        ],
-        "en": [
-          "Built the management system for recreational parks and the online store."
-        ]
-      },
-      "stack": [
-        "Node.js",
-        "TypeScript",
-        "Google Cloud Platform",
-        "Flutter"
       ]
     },
     {
@@ -488,8 +488,8 @@
         "es": "Ingeniería en Sistemas",
         "en": "Systems Engineering"
       },
-      "start": "2016-10",
-      "end": "2022-09"
+      "start": "2015",
+      "end": "2020"
     }
   ],
   "training": [
