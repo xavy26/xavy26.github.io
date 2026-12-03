@@ -85,6 +85,9 @@ h4 { font-size: 1.1rem; margin: 0 0 .15rem; }
 .focus { width: 100%; border-collapse: collapse; }
 .focus th, .focus td { text-align: left; padding: .7rem .5rem; border-bottom: 1px solid var(--line); vertical-align: top; }
 .focus th { width: 15rem; font-weight: 600; }
+.plain { padding-left: 1.2rem; margin: 0 0 1rem; }
+.plain li { margin-bottom: .35rem; }
+.plain .meta { margin-left: .4rem; font-size: .9rem; }
 .more { margin-top: 1.5rem; color: var(--muted); }
 .contact { padding-left: 1.2rem; }
 footer { padding-top: 1.5rem; padding-bottom: 3rem; border-top: 1px solid var(--line); color: var(--muted); font-size: .92rem; }

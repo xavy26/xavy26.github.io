@@ -19,6 +19,9 @@ LANGS = ("es", "en")
 UI = {
     "es": {
         "skip": "Saltar al contenido",
+        "education": "Formación e idiomas",
+        "training": "Cursos y certificados",
+        "languages": "Idiomas",
         "nav": "Navegación principal",
         "about": "Sobre mí",
         "experience": "Experiencia",
@@ -43,6 +46,9 @@ UI = {
     },
     "en": {
         "skip": "Skip to content",
+        "education": "Education and languages",
+        "training": "Courses and certificates",
+        "languages": "Languages",
         "nav": "Main navigation",
         "about": "About",
         "experience": "Experience",
@@ -98,7 +104,9 @@ def render_experience(data: dict, lang: str) -> str:
         end_html = f'<time datetime="{job["end"]}">{end}</time>' if job["end"] else end
         highlights = "".join(f"<li>{escape(h)}</li>" for h in job["highlights"][lang])
         tags = "".join(f"<li>{escape(s)}</li>" for s in job["stack"])
-        company = f'<a href="{escape(job["url"])}" rel="noopener">{escape(job["company"])}</a>'
+        company = escape(job["company"])
+        if job.get("url"):
+            company = f'<a href="{escape(job["url"])}" rel="noopener">{company}</a>'
         out.append(
             f"""<article class="job">
   <header>
@@ -146,6 +154,25 @@ def render_stack(data: dict, lang: str) -> str:
     return f'<dl class="stack">{"".join(rows)}</dl>'
 
 
+def render_education(data: dict, lang: str) -> str:
+    ui = UI[lang]
+    schools = "".join(
+        f'<li><strong>{e(s["degree"], lang)}</strong> · <a href="{escape(s["url"])}" rel="noopener">{escape(s["school"])}</a>'
+        f' <span class="meta">{month(s["start"], lang)} – {month(s["end"], lang)}</span></li>'
+        for s in data["education"]
+    )
+    training = "".join(
+        f'<li>{escape(c["title"])}{" · " + escape(c["issuer"]) if c.get("issuer") else ""} <span class="meta">{c["year"]}</span></li>'
+        for c in data["training"]
+    )
+    langs = "".join(f'<li>{e(l["name"], lang)}: {e(l["level"], lang)}</li>' for l in data["languages"])
+    return (
+        f'<ul class="plain">{schools}</ul>'
+        f'<h3>{ui["training"]}</h3><ul class="plain">{training}</ul>'
+        f'<h3>{ui["languages"]}</h3><ul class="plain">{langs}</ul>'
+    )
+
+
 def render_focus(data: dict, lang: str) -> str:
     rows = "".join(
         f"<tr><th scope=\"row\">{e(f['topic'], lang)}</th><td>{e(f['status'], lang)}</td></tr>"
@@ -162,6 +189,7 @@ def json_ld(data: dict, lang: str) -> str:
         "jobTitle": t(data["experience"][0]["role"], lang),
         "worksFor": {"@type": "Organization", "name": data["experience"][0]["company"]},
         "address": {"@type": "PostalAddress", "addressLocality": "Loja", "addressCountry": "EC"},
+        "alumniOf": {"@type": "CollegeOrUniversity", "name": data["education"][0]["school"]},
         "url": data["site"],
         "sameAs": list(data["links"].values()),
     }
@@ -202,6 +230,7 @@ def render(data: dict, lang: str) -> str:
     <a href="#experience">{ui["experience"]}</a>
     <a href="#projects">{ui["projects"]}</a>
     <a href="#stack">{ui["stack"]}</a>
+    <a href="#education">{ui["education"]}</a>
     <a href="#focus">{ui["focus"]}</a>
     <a href="#contact">{ui["contact"]}</a>
     <a class="lang" href="{other_href}" hreflang="{other}" lang="{other}" aria-label="{ui["other_lang_label"]}">{ui["other_lang"]}</a>
@@ -228,6 +257,9 @@ def render(data: dict, lang: str) -> str:
 </section>
 <section id="stack"><h2>{ui["stack"]}</h2>
 {render_stack(data, lang)}
+</section>
+<section id="education"><h2>{ui["education"]}</h2>
+{render_education(data, lang)}
 </section>
 <section id="focus"><h2>{ui["focus"]}</h2>
 <p>{ui["focus_intro"]}</p>

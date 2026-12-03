@@ -64,6 +64,8 @@ class SiteTests(unittest.TestCase):
 
     def test_external_links_are_https(self):
         for path, value in walk(DATA):
+            if value is None:
+                continue
             if path.endswith(".url") or ".links." in path:
                 self.assertTrue(str(value).startswith("https://"), f"{path}: {value}")
 
@@ -102,7 +104,7 @@ class SiteTests(unittest.TestCase):
     def test_no_secrets_or_internal_hosts(self):
         text = json.dumps(DATA)
         for pattern in (r"\bsk-[A-Za-z0-9]{20,}", r"ghp_[A-Za-z0-9]{10,}", r"AKIA[0-9A-Z]{12,}",
-                        r"(?i)password\s*[:=]", r"\b10\.\d+\.\d+\.\d+\b", r"localhost"):
+                        r"(?i)password\s*[:=]", r"\+?\d[\d\s-]{8,}\d", r"@(gmail|hotmail|outlook)\.", r"(?i)ciudadela|fecha de nacimiento", r"\b10\.\d+\.\d+\.\d+\b", r"localhost"):
             self.assertIsNone(re.search(pattern, text), pattern)
 
     def test_ai_work_is_not_overclaimed(self):

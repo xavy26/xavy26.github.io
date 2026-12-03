@@ -41,14 +41,16 @@
           "Modelado de datos con MongoDB y PostgreSQL según el servicio, y Redis para caché y coordinación.",
           "Eventos en tiempo real hacia las apps de punto de venta y de cocina con Socket.IO y Firebase Cloud Messaging.",
           "Aplicaciones Flutter (punto de venta y pantalla de cocina) con Riverpod y BLoC.",
-          "Despliegue en DigitalOcean con Docker, e integración con proveedores de pagos, facturación electrónica y mensajería."
+          "Despliegue en DigitalOcean con Docker, e integración con proveedores de pagos, facturación electrónica y mensajería.",
+          "Pruebas unitarias y de integración; control de versiones con Git, ramas y repositorios."
         ],
         "en": [
           "Backend services in NestJS and Node.js: a gateway as the HTTP entry point and domain services behind it over NATS, with user context propagated through headers and consistent error mapping.",
           "Data modeling with MongoDB and PostgreSQL per service, and Redis for caching and coordination.",
           "Real-time events to the point-of-sale and kitchen apps with Socket.IO and Firebase Cloud Messaging.",
           "Flutter applications (point of sale and kitchen display) with Riverpod and BLoC.",
-          "Deployment on DigitalOcean with Docker, and integration with payment, electronic-invoicing and messaging providers."
+          "Deployment on DigitalOcean with Docker, and integration with payment, electronic-invoicing and messaging providers.",
+          "Unit and integration tests; version control with Git, branches and repositories."
         ]
       },
       "stack": [
@@ -63,6 +65,132 @@
         "Flutter",
         "Riverpod",
         "BLoC"
+      ]
+    },
+    {
+      "company": "COOPMEGO",
+      "url": null,
+      "role": {
+        "es": "Asistente de procesamiento",
+        "en": "Processing assistant"
+      },
+      "start": "2022-08",
+      "end": "2023-01",
+      "summary": {
+        "es": "Puesto de procesamiento de información en Loja, trabajando con bases de datos, SQL y Excel.",
+        "en": "Information-processing role in Loja, working with databases, SQL and Excel."
+      },
+      "highlights": {
+        "es": [
+          "Trabajo con bases de datos y scripts SQL.",
+          "Procesamiento de información en Excel."
+        ],
+        "en": [
+          "Worked with databases and SQL scripts.",
+          "Information processing in Excel."
+        ]
+      },
+      "stack": [
+        "SQL",
+        "Excel"
+      ]
+    },
+    {
+      "company": "Tecnologia-Higo S.A.",
+      "url": null,
+      "role": {
+        "es": "Desarrollador de software",
+        "en": "Software developer"
+      },
+      "start": "2020-05",
+      "end": "2022-02",
+      "summary": {
+        "es": "Desarrollo de software y administración de servidores en Loja.",
+        "en": "Software development and server administration in Loja."
+      },
+      "highlights": {
+        "es": [
+          "Análisis y diseño de sistemas, y gestión de proyectos de software.",
+          "Instalación y administración de servidores Linux.",
+          "Módulo de facturación electrónica en Python.",
+          "Sistema de registro y control de mascotas (Node.js, Java y Flutter)."
+        ],
+        "en": [
+          "Systems analysis and design, and software project management.",
+          "Installation and administration of Linux servers.",
+          "Electronic invoicing module in Python.",
+          "Pet registration and control system (Node.js, Java and Flutter)."
+        ]
+      },
+      "stack": [
+        "Python",
+        "Node.js",
+        "Java",
+        "Flutter",
+        "Linux"
+      ]
+    },
+    {
+      "company": "BINNARIUM S.A.",
+      "url": null,
+      "role": {
+        "es": "Desarrollador",
+        "en": "Developer"
+      },
+      "start": "2020-05",
+      "end": "2022-02",
+      "summary": {
+        "es": "Sistema de gestión para parques recreativos y tienda virtual.",
+        "en": "Management system for recreational parks, and an online store."
+      },
+      "highlights": {
+        "es": [
+          "Desarrollo del sistema de gestión para parques recreativos y de la tienda virtual."
+        ],
+        "en": [
+          "Built the management system for recreational parks and the online store."
+        ]
+      },
+      "stack": [
+        "Node.js",
+        "TypeScript",
+        "Google Cloud Platform",
+        "Flutter"
+      ]
+    },
+    {
+      "company": "Nodo Electritelecom Ltda.",
+      "url": null,
+      "role": {
+        "es": "Desarrollador",
+        "en": "Developer"
+      },
+      "start": "2019-09",
+      "end": "2020-04",
+      "summary": {
+        "es": "Desarrollo de software y administración de servidores en Loja.",
+        "en": "Software development and server administration in Loja."
+      },
+      "highlights": {
+        "es": [
+          "Análisis y diseño de sistemas, y gestión de proyectos de software.",
+          "Instalación y administración de servidores Linux.",
+          "Sistema de autenticación centralizado.",
+          "Servidor de video en Node.js.",
+          "Aplicaciones móviles en Java: reproductor de películas y control de un robot."
+        ],
+        "en": [
+          "Systems analysis and design, and software project management.",
+          "Installation and administration of Linux servers.",
+          "Centralized authentication system.",
+          "Video server in Node.js.",
+          "Java mobile apps: a movie player and a robot controller."
+        ]
+      },
+      "stack": [
+        "Node.js",
+        "Java",
+        "Linux"
       ]
     }
   ],
@@ -227,6 +355,7 @@
         "TypeScript",
         "JavaScript",
         "Dart",
+        "Java",
         "Python",
         "SQL"
       ]
@@ -276,7 +405,8 @@
         "Docker Compose",
         "DigitalOcean",
         "Dokploy",
-        "GitHub Actions"
+        "GitHub Actions",
+        "Linux"
       ]
     },
     {
@@ -340,6 +470,73 @@
       "status": {
         "es": "Objetivo: es donde mi experiencia en mensajería, APIs y datos multi-tenant aporta más",
         "en": "Goal: where my messaging, API and multi-tenant data experience adds the most"
+      }
+    }
+  ],
+  "education": [
+    {
+      "school": "Universidad Nacional de Loja",
+      "url": "https://unl.edu.ec/",
+      "degree": {
+        "es": "Ingeniería en Sistemas",
+        "en": "Systems Engineering"
+      },
+      "start": "2016-10",
+      "end": "2022-09"
+    }
+  ],
+  "training": [
+    {
+      "title": "NestJS + Microservicios: Aplicaciones escalables y modulares",
+      "year": "2025"
+    },
+    {
+      "title": "Desarrollo backend escalable con Node",
+      "year": "2024"
+    },
+    {
+      "title": "Flutter - Móvil: De cero a experto",
+      "year": "2024"
+    },
+    {
+      "title": "Shadcn/ui: Componentes accesibles y personalizables",
+      "year": "2024"
+    },
+    {
+      "title": "Desarrollador Blockchain en Hyperledger Fabric",
+      "issuer": "Hyperledger Foundation",
+      "year": "2021"
+    },
+    {
+      "title": "Curso de introducción a Flutter",
+      "issuer": "ChiaTK",
+      "year": "2020"
+    },
+    {
+      "title": "Object Oriented Programming in Java",
+      "issuer": "Coursera",
+      "year": "2019"
+    }
+  ],
+  "languages": [
+    {
+      "name": {
+        "es": "Español",
+        "en": "Spanish"
+      },
+      "level": {
+        "es": "Nativo",
+        "en": "Native"
+      }
+    },
+    {
+      "name": {
+        "es": "Inglés",
+        "en": "English"
+      },
+      "level": {
+        "es": "Intermedio (B1)",
+        "en": "Intermediate (B1)"
       }
     }
   ]
