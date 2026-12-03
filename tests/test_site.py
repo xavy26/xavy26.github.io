@@ -89,6 +89,13 @@ class SiteTests(unittest.TestCase):
             for ref in re.findall(r'(?:href|src)="((?:\.\./)*assets/[^"]+)"', html):
                 self.assertTrue((base / ref).resolve().is_file(), f"{name}: missing {ref}")
 
+    def test_one_h1_and_motion_is_finite_and_respects_reduced_motion(self):
+        for name, html in build.build().items():
+            self.assertEqual(html.count("<h1>"), 1, name)
+            self.assertNotIn("indefinite", html, name)
+        css = (ROOT / "assets" / "style.css").read_text()
+        self.assertIn("prefers-reduced-motion: reduce", css)
+
     def test_pages_declare_language_and_alternates(self):
         es, en = build.build()["index.html"], build.build()["en/index.html"]
         self.assertIn('<html lang="es">', es)
