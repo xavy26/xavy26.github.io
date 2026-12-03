@@ -215,7 +215,8 @@
         "MongoDB",
         "PostgreSQL",
         "Flutter"
-      ]
+      ],
+      "featured": true
     },
     {
       "id": "piatti-common-lib",
@@ -236,7 +237,8 @@
         "NATS",
         "Redis",
         "Prometheus"
-      ]
+      ],
+      "featured": false
     },
     {
       "id": "stock-reconciliation-agent",
@@ -259,7 +261,8 @@
         "SQLAlchemy",
         "PostgreSQL",
         "pytest"
-      ]
+      ],
+      "featured": true
     },
     {
       "id": "nest-template",
@@ -281,7 +284,8 @@
         "PostgreSQL",
         "JWT",
         "Swagger"
-      ]
+      ],
+      "featured": false
     },
     {
       "id": "flutter-riverpod-template",
@@ -302,7 +306,8 @@
         "Dart",
         "Riverpod",
         "GoRouter"
-      ]
+      ],
+      "featured": false
     },
     {
       "id": "planpromin",
@@ -322,7 +327,8 @@
         "Astro",
         "TypeScript",
         "Vercel"
-      ]
+      ],
+      "featured": false
     },
     {
       "id": "management-tasks",
@@ -342,7 +348,8 @@
         "TypeScript",
         "PostgreSQL",
         "AWS"
-      ]
+      ],
+      "featured": false
     }
   ],
   "stack": [
